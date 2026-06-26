@@ -1,0 +1,1 @@
+# charmika-mini2
